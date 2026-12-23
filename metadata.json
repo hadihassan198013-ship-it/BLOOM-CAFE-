@@ -1,0 +1,6 @@
+{
+  "name": "Bloom Cafe",
+  "description": "A cozy 3D pastel town and café simulation game where you brew drinks, serve guests, hire staff, customize your avatar, and decorate your dream café.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
